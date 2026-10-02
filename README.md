@@ -8,6 +8,5 @@ UT Austin Electrical & Computer Engineering student focused on RTL Design, Embed
 * **Protocols & Interfaces:** UART, SPI, ADC/DAC, Timers, GPIO, SysTick Interrupts
 
 ### 🔭 Currently Learning & Building
-* Advanced Digital Design & VHDL (ECE 460M)
 * Computer Architecture & CPU Pipelines
 * Low-Level Systems Programming
